@@ -1,5 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Check, Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
 
 function PricingSection() {
   const [inView, setInView] = useState(false);
@@ -93,6 +95,7 @@ function PricingSection() {
               </div>
             </div>
 
+            <Link to="/signup" >
             <button
               className={`w-full py-2.5 rounded-xl text-xs font-semibold mb-8 transition ${
                 plan.popular
@@ -102,6 +105,7 @@ function PricingSection() {
             >
               Get Started
             </button>
+            </Link>
 
             <div className="border-t border-current opacity-20 mb-6"></div>
 
@@ -119,7 +123,7 @@ function PricingSection() {
                   <div className={`pricing-check-bg w-4 h-4 rounded-full flex items-center justify-center ${plan.popular ? 'bg-white/20 text-white' : 'bg-[#E9F3F4] text-[#2A8E9E]'}`}>
                     <Check size={10} />
                   </div>
-                  <span className={plan.popular ? 'opacity-90' : 'text-gray-600'}>{feature}</span>
+                  <span className={plan.popular ? 'opacity-90' : 'text-White-600'}>{feature}</span>
                 </li>
               ))}
             </ul>

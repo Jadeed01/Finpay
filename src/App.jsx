@@ -2,11 +2,6 @@ import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import "tailwindcss"
 
-
-import  Navbar  from './components/Navbar'
-import CTASection from './components/CTASection';
-import  Footer  from './components/Footer'
-
 import Home from './pages/Home'
 import About from './pages/About'
 import Pricing from './pages/Pricing'
@@ -28,9 +23,7 @@ function App() {
           <Route path="/signup" element={<Signup />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
-      </div>
-  
-      
+      </div>      
     </div>
   )
 }

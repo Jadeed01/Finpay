@@ -87,12 +87,17 @@ function Navbar() {
             </Link>
           ))}
           <div className="flex flex-col space-y-3 pt-3 border-t border-gray-100">
+            <Link to="/login">
             <button className="px-4 py-2 text-sm font-medium text-gray-700 text-left">
               Login
             </button>
-            <button className="px-5 py-2.5 text-sm font-medium text-white bg-[#2A8E9E] rounded-full">
+            </Link>
+            <Link to="/signup" className="px-5 py-2.5 text-sm font-medium text-white bg-[#2A8E9E] rounded-full">
+            <button>
               Sign Up
             </button>
+            </Link>
+          
           </div>
         </div>
       )}
